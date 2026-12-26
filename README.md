@@ -29,6 +29,7 @@ Found a bug or have an idea for one of my World of Warcraft addons? Tell me here
 | **Gotgan** | Macro Library | 매크로 창고 |
 | **Gwanje** | Addon Monitor | 관제 |
 | **Ildang** | Gathering Income | 일당 |
+| **Ipchal** | Loot Roll Helper | 입찰 |
 | **Josim** | Aggro Radar | 애드체크 |
 | **Jumun** | Craft Orders | 주문이요 |
 | **Masil** | Walking XP Bar | 마실 |
