@@ -26,6 +26,7 @@ Found a bug or have an idea for one of my World of Warcraft addons? Tell me here
 | **Bit** | Auto Brightness | 밝기조절 |
 | **Cinema** | Clean Screen | 영화관 |
 | **Eodi** | Meetup Helper | 어디? |
+| **Gotgan** | Macro Library | 매크로 창고 |
 | **Gwanje** | Addon Monitor | 관제 |
 | **Ildang** | Gathering Income | 일당 |
 | **Josim** | Aggro Radar | 애드체크 |
