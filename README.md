@@ -31,7 +31,7 @@ Found a bug or have an idea for one of my World of Warcraft addons? Tell me here
 | **Ildang** | Gathering Income | 일당 |
 | **Ipchal** | Loot Roll Helper | 입찰 |
 | **Josim** | Aggro Radar | 애드체크 |
-| **Jumun** | Craft Orders | 주문이요 |
+| **Jumun** | Craft Orders | 주문 |
 | **Masil** | Walking XP Bar | 마실 |
 | **Masil 4K** | 4K Scenery | 마실 4K 그림 팩 |
 | **PartyIn** | Party Finder | 파티인 |
