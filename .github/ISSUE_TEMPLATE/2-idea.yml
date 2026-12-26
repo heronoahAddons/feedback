@@ -12,6 +12,7 @@ body:
     attributes:
       label: "Addon / 애드온"
       options:
+        - "Choose an addon / 애드온을 골라 주세요"
         - "Biseo - Upkeep Helper / 비서"
         - "Bit - Auto Brightness / 밝기조절"
         - "Cinema - Clean Screen / 영화관"
