@@ -1,0 +1,44 @@
+name: "Translation fix / 번역 고치기"
+description: "A word or sentence reads wrong / 어색하거나 틀린 말이 있어요"
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Korean is easiest, but any language is fine. This page is public, so please leave out account details.
+        한글로 편하게 적어 주세요. 누구나 볼 수 있는 글이니 계정 정보는 적지 마세요.
+  - type: dropdown
+    id: addon
+    attributes:
+      label: "Addon / 애드온"
+      options:
+        - "Biseo - Upkeep Helper / 비서"
+        - "Bit - Auto Brightness / 밝기조절"
+        - "Cinema - Clean Screen / 영화관"
+        - "Eodi - Meetup Helper / 어디?"
+        - "Gwanje - Addon Monitor / 관제"
+        - "Ildang - Gathering Income / 일당"
+        - "Josim - Aggro Radar / 애드체크"
+        - "Jumun - Craft Orders / 주문이요"
+        - "Masil - Walking XP Bar / 마실"
+        - "Masil 4K - 4K Scenery / 마실 4K 그림 팩"
+        - "PartyIn - Party Finder / 파티인"
+        - "Ssakssak - Quest Cleaner / 싹싹"
+        - "Sukryeon - Profession Helper / 숙련"
+        - "Not sure / 잘 모르겠어요"
+    validations:
+      required: true
+  - type: input
+    id: lang
+    attributes:
+      label: "Language / 언어"
+      description: "For example Deutsch, Français, Русский"
+    validations:
+      required: false
+  - type: textarea
+    id: text
+    attributes:
+      label: "What should change? / 무엇을 고칠까요?"
+      description: "Write the text you see now and what it should say. / 지금 보이는 글과 바른 글을 적어 주세요."
+    validations:
+      required: true
