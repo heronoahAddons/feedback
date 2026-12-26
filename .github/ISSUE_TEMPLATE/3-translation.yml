@@ -1,6 +1,6 @@
 name: "Translation fix / 번역 고치기"
 description: "A word or sentence reads wrong / 어색하거나 틀린 말이 있어요"
-labels: ["translation"]
+labels: ["translation · 번역"]
 body:
   - type: markdown
     attributes:

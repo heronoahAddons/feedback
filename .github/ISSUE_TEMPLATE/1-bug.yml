@@ -1,6 +1,6 @@
 name: "Bug report / 버그 신고"
 description: "Something is broken or looks wrong / 안 되거나 이상하게 보여요"
-labels: ["bug"]
+labels: ["bug · 버그"]
 body:
   - type: markdown
     attributes:

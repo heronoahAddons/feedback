@@ -1,6 +1,6 @@
 name: "Suggestion / 제안"
 description: "An idea or something you would like to see / 있었으면 하는 기능이나 바꾸고 싶은 점"
-labels: ["idea"]
+labels: ["idea · 제안"]
 body:
   - type: markdown
     attributes:
