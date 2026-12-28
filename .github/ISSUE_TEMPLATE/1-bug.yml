@@ -29,6 +29,7 @@ body:
         - "PartyIn - Party Finder / 파티인"
         - "Ssakssak - Quest Cleaner / 싹싹"
         - "Sukryeon - Profession Helper / 숙련"
+        - "Terrain - Walking Paths for Addons / 테러인"
         - "Not sure / 잘 모르겠어요"
     validations:
       required: true
