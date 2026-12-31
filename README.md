@@ -38,4 +38,4 @@ Found a bug or have an idea for one of my World of Warcraft addons? Tell me here
 | **PartyIn** | Party Finder | 파티인 |
 | **Ssakssak** | Quest Cleaner | 싹싹 |
 | **Sukryeon** | Profession Helper | 숙련 |
-| **Terrain** | Route Engine | 테러인 |
+| **Terrain** | Route Engine | 지형 엔진 |
